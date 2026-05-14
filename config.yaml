@@ -1,0 +1,9 @@
+source:
+  image: "crpi-tlbq42lh4i28zkiz.cn-hangzhou.personal.cr.aliyuncs.com/liuxingo/aliyun:1.0"
+  username: "aliyun3193013299"
+  password: "*"
+
+destination:
+  image: "ccr.ccs.tencentyun.com/liuxingo/aliyun:1.0"
+  username: "100025670652"
+  password: "*"
